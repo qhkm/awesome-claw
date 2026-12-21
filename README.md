@@ -57,6 +57,7 @@ Clawdbot (Nov 2025)
 | **Repo** | [openclaw/openclaw](https://github.com/openclaw/openclaw) |
 | **Website** | [openclaw.ai](https://openclaw.ai/) |
 | **Docs** | [docs.openclaw.ai](https://docs.openclaw.ai/) |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. |
 | **Creator** | Peter Steinberger (Austria) |
 | **Stars** | 150,000+ |
 | **Language** | TypeScript/Node.js |
